@@ -1,5 +1,10 @@
-## Hi there 👋
+## Howdy 👋
 
+I'm **Luka Arellano**, a young programmer from Houston, Texas. 🤠
+
+I'm good at making Frontend projects using HTML5, CSS, and JavaScript. I am currently building my skills in Python and Backend development. 💻
+
+I mainly use GitHub to refer back to old projects of mine, and to interact with new projects I'm currently working on. ✍️
 <!--
 **lukaarellano/lukaarellano** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
